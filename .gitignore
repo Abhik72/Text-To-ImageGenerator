@@ -1,0 +1,7 @@
+venv/
+my_env/
+__pycache__/
+*.pyc
+.env
+generated_image.png
+.cache/
